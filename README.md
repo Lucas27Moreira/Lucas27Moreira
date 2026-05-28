@@ -2,7 +2,7 @@
 
 **`Full Stack Developer`**
 
-My name is **Lucas Moreira Oliveira**, I am **31 years old** and I am from **São Paulo, Brazil**.  
+My name is **Lucas Moreira Oliveira**, I am **32 years old** and I am from **São Paulo, Brazil**.  
 I hold a degree in **Systems Analysis and Development** and I am passionate about **technology and software development**.
 
 I am currently focused on building **Full Stack applications**, using modern technologies to create efficient, scalable, and well-structured solutions.
